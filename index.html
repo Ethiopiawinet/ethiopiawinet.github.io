@@ -39,7 +39,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;background:linear-gradient(#0
 nav.solid{background:#0F1B2Af2;border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
 .brand{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-weight:700;font-size:19px;text-decoration:none;line-height:1.1;color:var(--ink)}
-.brand svg{width:36px;height:36px;flex:none}
+.brand img{height:58px;width:auto;background:#F0EEE9;border-radius:8px;padding:4px 10px}
+.alogo{width:min(420px,100%);height:auto;margin-bottom:28px}
+.flogo{width:200px;height:auto;background:#F0EEE9;border-radius:10px;padding:8px 12px;margin-bottom:16px}
+@media(max-width:760px){.brand img{height:48px}}
 nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;align-items:center}
 nav ul a{display:inline-block;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--ink)}
 nav ul a:hover{color:var(--gold2)}
@@ -150,9 +153,7 @@ footer .bot{border-top:1px solid var(--line);padding:18px max(5vw,16px);font-siz
 
 <nav aria-label="Main" id="nav">
   <div class="w">
-    <a class="brand" href="#home">
-      <span>Ethiopiawinet Dance Crew</span>
-    </a>
+    <a class="brand" href="#home"><img src="logo.png" alt="Ethiopiawinet Dance Crew" width="900" height="494"></a>
     <ul>
       <li class="x"><a href="#about">About</a></li>
       <li class="x"><a href="#presenters">For presenters</a></li>
@@ -190,6 +191,7 @@ footer .bot{border-top:1px solid var(--line);padding:18px max(5vw,16px);font-siz
 <section class="band lt" id="about">
   <div class="w two">
     <div>
+      <img class="alogo" src="logo.png" alt="Ethiopiawinet Dance Crew logo" width="900" height="494" loading="lazy">
       <div class="kick">Our story</div>
       <h2>A crew born to preserve and elevate culture</h2>
       <p class="lead">We keep Ethiopia's living traditions visible, and we bring them to stages where new audiences can feel them.</p>
@@ -316,7 +318,7 @@ footer .bot{border-top:1px solid var(--line);padding:18px max(5vw,16px);font-siz
 <footer>
   <div class="w">
     <div>
-      <h3>Ethiopiawinet Dance Crew</h3>
+      <img class="flogo" src="logo.png" alt="Ethiopiawinet Dance Crew" width="900" height="494" loading="lazy">
       <p>Traditional Ethiopian dance, drumming, song and cultural theatre since 2009. Based in Virginia, USA.</p>
       <div class="social">
 <a href="https://www.facebook.com/share/1AHc5i5jwR/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.2 10.44 21.94V14.9H7.9V12.06h2.54v-2.2c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.84h-2.34v7.04C18.34 21.2 22 17.08 22 12.06Z"/></svg></a>
